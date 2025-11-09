@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Register | Darshan Joshi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-page">
+    <!-- LOGIN FORM -->
+    <div id="loginPage" class="auth-container fadeIn">
+      <h2>Welcome Back 👋</h2>
+      <p class="subtitle">Login to continue</p>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p id="errorMsg"></p>
+      <p class="switch">
+        Don’t have an account? 
+        <a href="#" onclick="showRegister()">Register</a>
+      </p>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div id="registerPage" class="auth-container fadeIn">
+      <h2>Create Account 🚀</h2>
+      <p class="subtitle">Sign up to get started</p>
+      <input type="text" id="newUsername" placeholder="Create Username">
+      <input type="email" id="newEmail" placeholder="Enter Email">
+      <input type="password" id="newPassword" placeholder="Create Password">
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <button onclick="register()">Register</button>
+      <p id="registerMsg"></p>
+      <p class="switch">
+        Already have an account? 
+        <a href="#" onclick="showLogin()">Login</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
